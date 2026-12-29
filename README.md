@@ -8,6 +8,9 @@ and returns every payment in and out, labelled, with its value on the day.
 
 A statement is a record of payments. **It is not tax advice.**
 
+The other parts: the [web app](https://github.com/tapped-twice/tap-frontend) and the
+[receipts contract](https://github.com/tapped-twice/tap-engine).
+
 ## Run it
 
 You need Node 22 or newer. No keys, accounts or paid services are required.
