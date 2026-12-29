@@ -1,0 +1,29 @@
+{
+  "name": "paytrail-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Income statements for people who get paid on Stellar: payment history, labels and prices",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server/index.ts",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/server/index.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prove": "tsx scripts/prove.ts",
+    "fixture": "tsx scripts/save-fixture.ts"
+  },
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

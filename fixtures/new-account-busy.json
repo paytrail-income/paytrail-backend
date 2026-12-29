@@ -1,0 +1,3617 @@
+{
+ "address": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+ "since": "2025-12-29T21:28:47.200Z",
+ "createdInWindow": true,
+ "balances": [
+  {
+   "balance": "0.0000010",
+   "limit": "922337203685.4775807",
+   "buying_liabilities": "0.0000000",
+   "selling_liabilities": "0.0000000",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+   "last_modified_ledger": 66197438,
+   "is_authorized": true,
+   "is_authorized_to_maintain_liabilities": true,
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN"
+  },
+  {
+   "balance": "0.0000000",
+   "limit": "922337203685.4775807",
+   "buying_liabilities": "0.0000000",
+   "selling_liabilities": "0.0000000",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+   "last_modified_ledger": 64530872,
+   "is_authorized": true,
+   "is_authorized_to_maintain_liabilities": true,
+   "is_clawback_enabled": true,
+   "asset_type": "credit_alphanum12",
+   "asset_code": "USDT0",
+   "asset_issuer": "GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q"
+  },
+  {
+   "balance": "0.0000000",
+   "buying_liabilities": "0.0000000",
+   "selling_liabilities": "0.0000000",
+   "asset_type": "native"
+  }
+ ],
+ "operations": [
+  {
+   "id": "284315831291080705",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "739ee06c622f6316880475b0acce575a8c9447c9523bb45d5fe81c23a9c70977",
+   "transaction_successful": true,
+   "created_at": "2026-12-26T09:50:48Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "76377"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "amount": "3.1500000"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CAXVSSPSX425WI3GNFQQH4UXDYD7ICZLDCEVEKXEJY6S5QZRZG4RTY6R",
+     "amount": "3.1499634"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CAXVSSPSX425WI3GNFQQH4UXDYD7ICZLDCEVEKXEJY6S5QZRZG4RTY6R",
+     "to": "CA3BKECVOKAQXYSPRSHIHJJ6AY47FSKGPUDBXQICGFGX3HZETLVKTJRW",
+     "amount": "3.1499634"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CC46GKMW5PZKVEI2NOMQXVS2YFDMH4WGFSVTO6SYUTTYFKEVOVB22HUM",
+     "amount": "0.0000255"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CC46GKMW5PZKVEI2NOMQXVS2YFDMH4WGFSVTO6SYUTTYFKEVOVB22HUM",
+     "to": "CDFOCYY5QPDIUXSOTDSDRJOQNBYJ27C4KFJC6IUKQCJDBMNNYFI4BH56",
+     "amount": "0.0000255"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "amount": "0.0000111"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "to": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+     "amount": "0.0000111"
+    }
+   ]
+  },
+  {
+   "id": "284315706735489025",
+   "type": "payment",
+   "source_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "transaction_hash": "3d222af524a4886282e83693f0088eeaccf42ab8c1916d65914bcb33942c44dc",
+   "transaction_successful": true,
+   "created_at": "2026-12-26T09:48:23Z",
+   "transaction": {
+    "fee_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+    "fee_charged": "100"
+   },
+   "from": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "284160220329709569",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "571f461b132b4aeaf5bbe98f8401a817b181d9453dba99025570f8a13af16404",
+   "transaction_successful": true,
+   "created_at": "2026-12-24T07:30:57Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "84984"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "amount": "2.8500000"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+     "amount": "0.0262225"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+     "to": "CAKEY2HIE324O6EX6HFTZK2UFDEYINXDFDVKU3I55AK6SOCHLSGGDQA6",
+     "amount": "0.0262225"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+     "amount": "2.8095028"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+     "to": "CAVYRDPTEBGOJWZZIMPDEKSBZMKV6MMP4SZYMDOAX6OU22ULQ522WEB2",
+     "amount": "2.8095028"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "amount": "0.0142747"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "to": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+     "amount": "0.0142747"
+    }
+   ]
+  },
+  {
+   "id": "284160168789827585",
+   "type": "payment",
+   "source_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "transaction_hash": "6c37cab268ef0f3f8807f9bbfff60cda8f9eb2f228d2954b68e220de5a1a68a3",
+   "transaction_successful": true,
+   "created_at": "2026-12-24T07:29:57Z",
+   "transaction": {
+    "fee_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+    "fee_charged": "100"
+   },
+   "from": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "283705954523533313",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "51dbe1be0bfd8f73a22a2d11ac7048cd52a2d4bf2edb1a262a1ba682c1df6d15",
+   "transaction_successful": true,
+   "created_at": "2026-12-18T04:35:44Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "70810"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "amount": "2.8200000"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+     "amount": "0.0501991"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+     "to": "CAKEY2HIE324O6EX6HFTZK2UFDEYINXDFDVKU3I55AK6SOCHLSGGDQA6",
+     "amount": "0.0501991"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+     "amount": "2.7558877"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+     "to": "CAVYRDPTEBGOJWZZIMPDEKSBZMKV6MMP4SZYMDOAX6OU22ULQ522WEB2",
+     "amount": "2.7558877"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "amount": "0.0139132"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "to": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+     "amount": "0.0139132"
+    }
+   ]
+  },
+  {
+   "id": "283694916457242625",
+   "type": "payment",
+   "source_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "transaction_hash": "322383d756b40aa5e8e402998ae80169d4c65818513b2d24d28a54ef3dc8004e",
+   "transaction_successful": true,
+   "created_at": "2026-12-18T01:01:32Z",
+   "transaction": {
+    "fee_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+    "fee_charged": "100"
+   },
+   "from": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "283694538502270977",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "1faa16a750aaffd4ccd9e53459a2e5dfc0421c68347f212aefeae989a61b6a61",
+   "transaction_successful": true,
+   "created_at": "2026-12-18T00:54:12Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "357709"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDQRIJZPY5WSBY2NPPH2WDVUPO7VAASYP3OPAO5QS3ATLEFMUCXUEMAQ",
+     "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "amount": "11.8865990"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "amount": "11.8865990"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+     "amount": "0.2115948"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+     "to": "CAKEY2HIE324O6EX6HFTZK2UFDEYINXDFDVKU3I55AK6SOCHLSGGDQA6",
+     "amount": "0.2115948"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+     "amount": "11.6163590"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+     "to": "CAVYRDPTEBGOJWZZIMPDEKSBZMKV6MMP4SZYMDOAX6OU22ULQ522WEB2",
+     "amount": "11.6163590"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+     "to": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "amount": "0.0586452"
+    },
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+     "to": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+     "amount": "0.0586452"
+    }
+   ]
+  },
+  {
+   "id": "283251229156048897",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "a1546f7f25e3b0af495f1abf2517a1decd48f91d95123d8029a8b698e1252234",
+   "transaction_successful": true,
+   "created_at": "2026-12-12T01:31:47Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "51405"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "3.6800000"
+    }
+   ]
+  },
+  {
+   "id": "283251181910994945",
+   "type": "payment",
+   "source_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "transaction_hash": "f4a9a5f30f4507f72eddb6105a5594871968f39b418b8121fd18f039f067b496",
+   "transaction_successful": true,
+   "created_at": "2026-12-12T01:30:52Z",
+   "transaction": {
+    "fee_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+    "fee_charged": "100"
+   },
+   "from": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "282135946408239105",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "f1a26b64160c24719880d3be75dad5d8fe25902527b6929e5cafb5f4bbf6e5db",
+   "transaction_successful": true,
+   "created_at": "2026-11-26T23:25:39Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "53575"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "8.1900000"
+    }
+   ]
+  },
+  {
+   "id": "282135864803508225",
+   "type": "payment",
+   "source_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "transaction_hash": "3f4e260bff4d41dc439f4c21d33bd11650fa0f8e24e0ee49b2a3a7fed5dba172",
+   "transaction_successful": true,
+   "created_at": "2026-11-26T23:24:04Z",
+   "transaction": {
+    "fee_account": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+    "fee_charged": "100"
+   },
+   "from": "GC5YGXXYCEXLEJ5VRDDLEASU54LRJM52DROHE2FKRNLSYB2BWCRMAO5O",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "280942486665555969",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "89bcdb498b9496cce57ba7b96b36fc1e17870d2bc2f676df062f26960337cb56",
+   "transaction_successful": true,
+   "created_at": "2026-11-10T21:29:02Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY"
+  },
+  {
+   "id": "280942396471771137",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "c16becfe49feeeef90c14b9ca7ce63ced3a25831d82e5012077f293cf354a812",
+   "transaction_successful": true,
+   "created_at": "2026-11-10T21:27:17Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "23129"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "amount": "21.3900002"
+    }
+   ]
+  },
+  {
+   "id": "280826131706744833",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "9009d45abc8192f02459c0494a12adaec5a43760fa523012c5ebcb9488c1eb7d",
+   "transaction_successful": true,
+   "created_at": "2026-11-09T07:51:27Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "26087"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "2.1800000"
+    }
+   ]
+  },
+  {
+   "id": "280637659951816705",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "5ce756c90ff4db69819e1873bc463ac38d598f0255ce3cd06dcd64a6892650cf",
+   "transaction_successful": true,
+   "created_at": "2026-11-06T18:54:37Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "280625015568588801",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "267fd7a09d2b9451578dc61d9a8dcbcf328f1f3c9fb884d1da9d035e181126b4",
+   "transaction_successful": true,
+   "created_at": "2026-11-06T14:49:17Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "30791"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "8.5500000"
+    }
+   ]
+  },
+  {
+   "id": "280584754544640001",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "f488f6261fd80efad189b213672f50a650301f1713d4db5118250789db1b5777",
+   "transaction_successful": true,
+   "created_at": "2026-11-06T01:48:06Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "280561548836388865",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "2f837cc3cb0bd9355dfdc4512d415c0a6c8585b9474d5a88d7406192f8c61ba0",
+   "transaction_successful": true,
+   "created_at": "2026-11-05T18:17:51Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "280254050653483009",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "ed9ccb839b19e470f956b82ed8be208ed2e0621b6868cfce74c81281b034e4ed",
+   "transaction_successful": true,
+   "created_at": "2026-11-01T14:47:19Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "23662"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "9.3900000"
+    }
+   ]
+  },
+  {
+   "id": "280247225949650945",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "d02f39d665c9d7c1a4b6ceb20d038b44fea1ab0ec4e0b6e308d41311a17f6670",
+   "transaction_successful": true,
+   "created_at": "2026-11-01T12:34:54Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "280140474538151937",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "f4cc115e4791cfe3d125eadda99e09e1087451dcc1f9f2a21fae6f60dcc4cc3d",
+   "transaction_successful": true,
+   "created_at": "2026-10-31T02:03:39Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "24836"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "1.2500000"
+    }
+   ]
+  },
+  {
+   "id": "280139989206286337",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "0757a46ada86f242e17b3a372666b5e07bd398b74cc8b06786f0a10c015a7896",
+   "transaction_successful": true,
+   "created_at": "2026-10-31T01:54:14Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279984781973176321",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "2417c910fc68a1129c74aab52f0cb507575faaf883e0268e65c761fd5ce7a865",
+   "transaction_successful": true,
+   "created_at": "2026-10-28T23:42:48Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY"
+  },
+  {
+   "id": "279984507095425025",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "f7a0311ffa94913fdf46351ce39b954bffb5555971f3b3d8382132645597412d",
+   "transaction_successful": true,
+   "created_at": "2026-10-28T23:37:28Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "24213"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "amount": "22.8700007"
+    }
+   ]
+  },
+  {
+   "id": "279829574740926465",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "7438dc409cc288af4395801364f585f84d3a20200ffab7050dd1cdf97a2f7492",
+   "transaction_successful": true,
+   "created_at": "2026-10-26T21:31:23Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "19245"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "1.5600000"
+    }
+   ]
+  },
+  {
+   "id": "279829540380065793",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "d932e211abc633a5e6b45dcb91467c11337f79a27839e1caa85bfde65937c1ce",
+   "transaction_successful": true,
+   "created_at": "2026-10-26T21:30:43Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279829067936083969",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "06cdcd6558d52a44a0b120667220f5bcbbeed43296b42e9dae9c60f346129d4e",
+   "transaction_successful": true,
+   "created_at": "2026-10-26T21:21:33Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "26648"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "1.4100000"
+    }
+   ]
+  },
+  {
+   "id": "279828724336467969",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "591308ba6f9578d9958798d8652515c8b8e3372d8f00e6bf6151a1d9e6447e29",
+   "transaction_successful": true,
+   "created_at": "2026-10-26T21:14:53Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279607632305258497",
+   "type": "payment",
+   "source_account": "GBQEXUATH6B3KA2KIJLOKIKBXIBMXIR2P33BCXF2AXLG4JGYOMBDTJYS",
+   "transaction_hash": "53bedfbb6f58e41d69b013eedc2c0afe2083b1344ecfcfb31d5caf0c07997adf",
+   "transaction_successful": false,
+   "created_at": "2026-10-23T21:45:08Z",
+   "transaction": {
+    "fee_account": "GBQEXUATH6B3KA2KIJLOKIKBXIBMXIR2P33BCXF2AXLG4JGYOMBDTJYS",
+    "fee_charged": "100"
+   },
+   "from": "GBQEXUATH6B3KA2KIJLOKIKBXIBMXIR2P33BCXF2AXLG4JGYOMBDTJYS",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279607623715508225",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "cfa3f3b7bc7d0e81a90024ced520df24a2bbad8f02e1c843a328e87e292ac87c",
+   "transaction_successful": true,
+   "created_at": "2026-10-23T21:44:58Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "22640"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "1.6100000"
+    }
+   ]
+  },
+  {
+   "id": "279607537815822337",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "fdf91a5694796b4e55be273bc581b6abced26a8bb24612a225a3780d57c7f5ec",
+   "transaction_successful": true,
+   "created_at": "2026-10-23T21:43:18Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279607400376844289",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "f6f8658eaa907cf70fcb00fc50d52cd244e605b0ce8ae2ea19a8400a8dbb6998",
+   "transaction_successful": true,
+   "created_at": "2026-10-23T21:40:38Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279530971435819009",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "3ec4aa419c481d85341071e2f87b78b5d023f51606d336438979465b5bd628fa",
+   "transaction_successful": true,
+   "created_at": "2026-10-22T20:57:43Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "28846"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "3.6000000"
+    }
+   ]
+  },
+  {
+   "id": "279526285625176065",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "56298c456a1c8e61be41bf6aed665e620b87afb743e79f58a82b513bf430db45",
+   "transaction_successful": true,
+   "created_at": "2026-10-22T19:26:48Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279459610551787521",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "2c0fb817ec0b40c0ae30b5b922d13347d6da6f52778c7d0087305fa7bffd92b8",
+   "transaction_successful": true,
+   "created_at": "2026-10-21T21:53:08Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279326024184025089",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "32177cd4ce43f56e29a48f7e61524cd2d9558070917a9b0d035df67e762ccbb2",
+   "transaction_successful": true,
+   "created_at": "2026-10-20T02:41:13Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279230250709426177",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5e87f658952f04f90a8c74d89b7e403c702008726eb8fc3b3850f435b97be231",
+   "transaction_successful": true,
+   "created_at": "2026-10-18T19:42:58Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "48901"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "2.3000000"
+    }
+   ]
+  },
+  {
+   "id": "279144192448917505",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "63f838e4149d8506563fcd32c350444f744b81f2fa57a89e3b2a7936ea52ab47",
+   "transaction_successful": true,
+   "created_at": "2026-10-17T15:53:12Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE"
+  },
+  {
+   "id": "279143956225384449",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "6fb0d769fd04a958e1c26b0dbe798db929807862a9d0357abb86b57168fb6989",
+   "transaction_successful": true,
+   "created_at": "2026-10-17T15:48:37Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "279095697972711425",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "321edfa6360e9b5079dfc0d01431e8c762f124430a542b6f77144e216dfc2111",
+   "transaction_successful": true,
+   "created_at": "2026-10-17T00:12:17Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278955265428074497",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "6a17e56f7355073c6aaaf44263fd9f13014aaf11c77b5bbd94a1e25c20019fc4",
+   "transaction_successful": true,
+   "created_at": "2026-10-15T02:47:32Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "56370"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "2.1700000"
+    }
+   ]
+  },
+  {
+   "id": "278856111811989505",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "dd7a414a3d3c24e1cf24e3589e486aa887310a489345ac9356afe8ae5b575431",
+   "transaction_successful": true,
+   "created_at": "2026-10-13T18:43:42Z",
+   "transaction": {
+    "fee_account": "GCKREUNEVI6RL7274ZKQXXDOF2FPH7UEHF6PMR5B6SYWS3EMNS52ZB7N",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278613128332435457",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5db9a32e1b8aef2191abb1c9953ee69725ca7364b077ca85707939dccc1fc55e",
+   "transaction_successful": true,
+   "created_at": "2026-10-10T12:09:12Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE"
+  },
+  {
+   "id": "278572755639619585",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "2323d41b19e2d7018ab6db7845b6eab32075bfdfb96b00652dad8f6ed3dc7106",
+   "transaction_successful": true,
+   "created_at": "2026-10-09T23:05:52Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278482488311988225",
+   "type": "payment",
+   "source_account": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE",
+   "transaction_hash": "d8db2e3fe7451d3ca37c8cbe5d38a47ab0a6d38cd75ffc70051e75ae5136470f",
+   "transaction_successful": true,
+   "created_at": "2026-10-08T17:54:27Z",
+   "transaction": {
+    "fee_account": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE",
+    "fee_charged": "100"
+   },
+   "from": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278410599150387201",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "487155bc57bc3142757d3e77c024bd606cddd13e4b86567198665b877a5b35a1",
+   "transaction_successful": true,
+   "created_at": "2026-10-07T18:39:37Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "44403"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "0.6800000"
+    }
+   ]
+  },
+  {
+   "id": "278402412942249985",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "a7c6df4c1836f4d074367cadd29873ed034b0ebd4122091a805ef3c017d38efa",
+   "transaction_successful": true,
+   "created_at": "2026-10-07T16:00:47Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE"
+  },
+  {
+   "id": "278402266913423361",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "1aac4a8b2631041adff48707fdda9e059f08349085225a8a4e325b7d2088bd33",
+   "transaction_successful": true,
+   "created_at": "2026-10-07T15:57:57Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE"
+  },
+  {
+   "id": "278402228258672641",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "bfc4b3df9a674874aa6714af1c7e47b69a61c604d62dcd36f87d472950b2665b",
+   "transaction_successful": true,
+   "created_at": "2026-10-07T15:57:12Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278349211182211073",
+   "type": "payment",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "9c47568da7cba24c92a2718d66351e5795f42562a9e2f83e6e8690d9d96cd69b",
+   "transaction_successful": true,
+   "created_at": "2026-10-06T22:48:32Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "200"
+   },
+   "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "to": "GCAT6OVDBOCTPY64IXVBOH5XNTDTO7LHWYYP32KSKG4AEIXGMCWO2IGE"
+  },
+  {
+   "id": "278348760210280449",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "a131af18083bbbfc430d2f11b687c96a3543242f1ff6ce4c0a154ca2ce09c6d9",
+   "transaction_successful": true,
+   "created_at": "2026-10-06T22:39:47Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278348609886711809",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "1ee18de5f523b500d10dc413c0236eca3e3be54b25962cb7aa14d48fc6f97956",
+   "transaction_successful": true,
+   "created_at": "2026-10-06T22:36:52Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278297933567873025",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "3f241f7c95349dd84344819eb88b09e5f8c2fad60555e557688ffa281cd71820",
+   "transaction_successful": true,
+   "created_at": "2026-10-06T06:13:37Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "45201"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "1.6900000"
+    }
+   ]
+  },
+  {
+   "id": "278297791833399297",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "9606b273b65dd93cf510ec3203af78fe66198f81736474c0dd9946e7956c3ff9",
+   "transaction_successful": true,
+   "created_at": "2026-10-06T06:10:52Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278228969277931521",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "9de8ee7e19b8fc0dd2def2fe8c85d7d640d29a1fe29f8dd86ca7262e92e571c9",
+   "transaction_successful": true,
+   "created_at": "2026-10-05T07:55:32Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "38742"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "0.9700000"
+    }
+   ]
+  },
+  {
+   "id": "278228754529566721",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "8026c29b5f05dee1dbb0d7600e595796bc4963ae151ef4b92b116b39e5a1999d",
+   "transaction_successful": true,
+   "created_at": "2026-10-05T07:51:22Z",
+   "transaction": {
+    "fee_account": "GBYDMQMYUDBMPBPIYZSQRPMUG4X5UH3Q7CTF35ONGPF2HHECNPAGD7RP",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "278156526064541697",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "dab209326c394614373c4ade2ccce85adaf678134c36d70b9645b66c9813546f",
+   "transaction_successful": true,
+   "created_at": "2026-10-04T08:29:57Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "48682"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "3.0500000"
+    }
+   ]
+  },
+  {
+   "id": "278155001350914049",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "c9e2cdec3fb3f2949d6ff80a6243b1bb1be9554ec06453069c3f6bfb01874b6d",
+   "transaction_successful": true,
+   "created_at": "2026-10-04T08:00:22Z",
+   "transaction": {
+    "fee_account": "GB2RAILEWRBZWXMGJ6LGQJZJLMNZ66FBXFYBYSMC7Y5ZLVTRVLSXLHXT",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "277910128086069249",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "9e3e465fe001726c4b64a85794dc8dfe8f3ee36f83a5373ceb67eb12c3fffd51",
+   "transaction_successful": true,
+   "created_at": "2026-10-01T00:49:12Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "38812"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "0.5000000"
+    }
+   ]
+  },
+  {
+   "id": "277889447818391553",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "faa0742b601796158553ffb406fe899db3e78dbefe5f4deb3780dd611b49a155",
+   "transaction_successful": true,
+   "created_at": "2026-09-30T18:07:57Z",
+   "transaction": {
+    "fee_account": "GCOIFGXZSCZRVIJL34KDS2J5PIBMN3JIYM5CDI2TDEY3LEOKB5SXAI2R",
+    "fee_charged": "52176"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "amount": "0.5000001"
+    }
+   ]
+  },
+  {
+   "id": "277605460285849606",
+   "type": "end_sponsoring_future_reserves",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5a7ce143f01847a55c3058651afca713a60491f87e6d0a5662e27225c259286b",
+   "transaction_successful": true,
+   "created_at": "2026-09-26T22:17:51Z",
+   "transaction": {
+    "fee_account": "GD2RQNADJMQ6X4ZS5YYUONPTZMGLFKSWXNFNXCZTMSWPWJX2BXA3FMQK",
+    "fee_charged": "600"
+   }
+  },
+  {
+   "id": "277605460285849605",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5a7ce143f01847a55c3058651afca713a60491f87e6d0a5662e27225c259286b",
+   "transaction_successful": true,
+   "created_at": "2026-09-26T22:17:51Z",
+   "transaction": {
+    "fee_account": "GD2RQNADJMQ6X4ZS5YYUONPTZMGLFKSWXNFNXCZTMSWPWJX2BXA3FMQK",
+    "fee_charged": "600"
+   }
+  },
+  {
+   "id": "277605460285849604",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5a7ce143f01847a55c3058651afca713a60491f87e6d0a5662e27225c259286b",
+   "transaction_successful": true,
+   "created_at": "2026-09-26T22:17:51Z",
+   "transaction": {
+    "fee_account": "GD2RQNADJMQ6X4ZS5YYUONPTZMGLFKSWXNFNXCZTMSWPWJX2BXA3FMQK",
+    "fee_charged": "600"
+   }
+  },
+  {
+   "id": "277605460285849603",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5a7ce143f01847a55c3058651afca713a60491f87e6d0a5662e27225c259286b",
+   "transaction_successful": true,
+   "created_at": "2026-09-26T22:17:51Z",
+   "transaction": {
+    "fee_account": "GD2RQNADJMQ6X4ZS5YYUONPTZMGLFKSWXNFNXCZTMSWPWJX2BXA3FMQK",
+    "fee_charged": "600"
+   }
+  },
+  {
+   "id": "277605460285849602",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "5a7ce143f01847a55c3058651afca713a60491f87e6d0a5662e27225c259286b",
+   "transaction_successful": true,
+   "created_at": "2026-09-26T22:17:51Z",
+   "transaction": {
+    "fee_account": "GD2RQNADJMQ6X4ZS5YYUONPTZMGLFKSWXNFNXCZTMSWPWJX2BXA3FMQK",
+    "fee_charged": "600"
+   }
+  },
+  {
+   "id": "277605460285849601",
+   "type": "begin_sponsoring_future_reserves",
+   "source_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+   "transaction_hash": "5a7ce143f01847a55c3058651afca713a60491f87e6d0a5662e27225c259286b",
+   "transaction_successful": true,
+   "created_at": "2026-09-26T22:17:51Z",
+   "transaction": {
+    "fee_account": "GD2RQNADJMQ6X4ZS5YYUONPTZMGLFKSWXNFNXCZTMSWPWJX2BXA3FMQK",
+    "fee_charged": "600"
+   }
+  },
+  {
+   "id": "277454702639300609",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "bd09495fa3b189df6b8fd3d38cc2856444a7c72f4639dc6876d01716312f3644",
+   "transaction_successful": true,
+   "created_at": "2026-09-24T21:32:44Z",
+   "transaction": {
+    "fee_account": "GBD35YA7ZQDT4SI3ATAHKSDDOYOSEWCWN5UM2CVOULXPNLTO2LZEF77W",
+    "fee_charged": "49507"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "1.1800000"
+    }
+   ]
+  },
+  {
+   "id": "277454487890038785",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "afa168aba10c9739b925efcffe94f80a890177bc54d1d80ccea7ddc66c6ccc13",
+   "transaction_successful": true,
+   "created_at": "2026-09-24T21:28:34Z",
+   "transaction": {
+    "fee_account": "GCSD4DW4O2HHJYFLL42ZW6YHOJEETOXX4OQINHDB7NCVWLEKCSDRTTIJ",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "277170435933392897",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "7f8685ecba325df1d4b2bebe500b0c2c10c1412f17c020ed51467df5175ff7b8",
+   "transaction_successful": true,
+   "created_at": "2026-09-21T01:37:13Z",
+   "transaction": {
+    "fee_account": "GBD35YA7ZQDT4SI3ATAHKSDDOYOSEWCWN5UM2CVOULXPNLTO2LZEF77W",
+    "fee_charged": "38817"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "0.6000000"
+    }
+   ]
+  },
+  {
+   "id": "277160501674020865",
+   "type": "invoke_host_function",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "0e11d5015e283dc47bd31d4bdbbefe7af16d186f6828d83cad7b25af4dd6e90d",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T22:24:28Z",
+   "transaction": {
+    "fee_account": "GBD35YA7ZQDT4SI3ATAHKSDDOYOSEWCWN5UM2CVOULXPNLTO2LZEF77W",
+    "fee_charged": "288005"
+   },
+   "asset_balance_changes": [
+    {
+     "asset_type": "credit_alphanum4",
+     "asset_code": "USDC",
+     "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+     "type": "transfer",
+     "from": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+     "to": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+     "amount": "2.0000000"
+    }
+   ]
+  },
+  {
+   "id": "277159213183229953",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "1b16ac568b385029933fc2cd5034214bf3a255549712286c00635742af6b25b4",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:59:28Z",
+   "transaction": {
+    "fee_account": "GCSD4DW4O2HHJYFLL42ZW6YHOJEETOXX4OQINHDB7NCVWLEKCSDRTTIJ",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "277157997707800577",
+   "type": "payment",
+   "source_account": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "transaction_hash": "7b7fae8ef5365750d54a03a71e1c6aaa3a21f9447962f0ae0a39c63e10048956",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:53Z",
+   "transaction": {
+    "fee_account": "GCSD4DW4O2HHJYFLL42ZW6YHOJEETOXX4OQINHDB7NCVWLEKCSDRTTIJ",
+    "fee_charged": "100"
+   },
+   "from": "GDMKWMF2PWEM4KCW7UJMWENEEL4PFZ7O5MHIZ2E3WDQH5VWCFNYGQ6EY",
+   "to": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "277157984822394889",
+   "type": "end_sponsoring_future_reserves",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394888",
+   "type": "change_trust",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394887",
+   "type": "change_trust",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394886",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394885",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394884",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394883",
+   "type": "set_options",
+   "source_account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  },
+  {
+   "id": "277157984822394882",
+   "type": "create_account",
+   "source_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   },
+   "funder": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4"
+  },
+  {
+   "id": "277157984822394881",
+   "type": "begin_sponsoring_future_reserves",
+   "source_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+   "transaction_hash": "08a19bed900a80cb1645cc097a6fb0adb7f5a4bdd10403a6156631250672fcfd",
+   "transaction_successful": true,
+   "created_at": "2026-09-20T21:35:38Z",
+   "transaction": {
+    "fee_account": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2",
+    "fee_charged": "900"
+   }
+  }
+ ],
+ "effects": [
+  {
+   "id": "284315831291080705-14",
+   "paging_token": "284315831291080705-14",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+   "amount": "0.0000111"
+  },
+  {
+   "id": "284315831291080705-13",
+   "paging_token": "284315831291080705-13",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0000111"
+  },
+  {
+   "id": "284315831291080705-12",
+   "paging_token": "284315831291080705-12",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0000111"
+  },
+  {
+   "id": "284315831291080705-11",
+   "paging_token": "284315831291080705-11",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0000111"
+  },
+  {
+   "id": "284315831291080705-10",
+   "paging_token": "284315831291080705-10",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDFOCYY5QPDIUXSOTDSDRJOQNBYJ27C4KFJC6IUKQCJDBMNNYFI4BH56",
+   "amount": "0.0000255"
+  },
+  {
+   "id": "284315831291080705-9",
+   "paging_token": "284315831291080705-9",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC46GKMW5PZKVEI2NOMQXVS2YFDMH4WGFSVTO6SYUTTYFKEVOVB22HUM",
+   "amount": "0.0000255"
+  },
+  {
+   "id": "284315831291080705-8",
+   "paging_token": "284315831291080705-8",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC46GKMW5PZKVEI2NOMQXVS2YFDMH4WGFSVTO6SYUTTYFKEVOVB22HUM",
+   "amount": "0.0000255"
+  },
+  {
+   "id": "284315831291080705-7",
+   "paging_token": "284315831291080705-7",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0000255"
+  },
+  {
+   "id": "284315831291080705-6",
+   "paging_token": "284315831291080705-6",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CA3BKECVOKAQXYSPRSHIHJJ6AY47FSKGPUDBXQICGFGX3HZETLVKTJRW",
+   "amount": "3.1499634"
+  },
+  {
+   "id": "284315831291080705-5",
+   "paging_token": "284315831291080705-5",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAXVSSPSX425WI3GNFQQH4UXDYD7ICZLDCEVEKXEJY6S5QZRZG4RTY6R",
+   "amount": "3.1499634"
+  },
+  {
+   "id": "284315831291080705-4",
+   "paging_token": "284315831291080705-4",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAXVSSPSX425WI3GNFQQH4UXDYD7ICZLDCEVEKXEJY6S5QZRZG4RTY6R",
+   "amount": "3.1499634"
+  },
+  {
+   "id": "284315831291080705-3",
+   "paging_token": "284315831291080705-3",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "3.1499634"
+  },
+  {
+   "id": "284315831291080705-2",
+   "paging_token": "284315831291080705-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "3.1500000"
+  },
+  {
+   "id": "284315831291080705-1",
+   "paging_token": "284315831291080705-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-12-26T09:50:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.1500000"
+  },
+  {
+   "id": "284315706735489025-1",
+   "paging_token": "284315706735489025-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-12-26T09:48:23Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.1500000"
+  },
+  {
+   "id": "284160220329709569-14",
+   "paging_token": "284160220329709569-14",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+   "amount": "0.0142747"
+  },
+  {
+   "id": "284160220329709569-13",
+   "paging_token": "284160220329709569-13",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0142747"
+  },
+  {
+   "id": "284160220329709569-12",
+   "paging_token": "284160220329709569-12",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0142747"
+  },
+  {
+   "id": "284160220329709569-11",
+   "paging_token": "284160220329709569-11",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0142747"
+  },
+  {
+   "id": "284160220329709569-10",
+   "paging_token": "284160220329709569-10",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAVYRDPTEBGOJWZZIMPDEKSBZMKV6MMP4SZYMDOAX6OU22ULQ522WEB2",
+   "amount": "2.8095028"
+  },
+  {
+   "id": "284160220329709569-9",
+   "paging_token": "284160220329709569-9",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+   "amount": "2.8095028"
+  },
+  {
+   "id": "284160220329709569-8",
+   "paging_token": "284160220329709569-8",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+   "amount": "2.8095028"
+  },
+  {
+   "id": "284160220329709569-7",
+   "paging_token": "284160220329709569-7",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "2.8095028"
+  },
+  {
+   "id": "284160220329709569-6",
+   "paging_token": "284160220329709569-6",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAKEY2HIE324O6EX6HFTZK2UFDEYINXDFDVKU3I55AK6SOCHLSGGDQA6",
+   "amount": "0.0262225"
+  },
+  {
+   "id": "284160220329709569-5",
+   "paging_token": "284160220329709569-5",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+   "amount": "0.0262225"
+  },
+  {
+   "id": "284160220329709569-4",
+   "paging_token": "284160220329709569-4",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+   "amount": "0.0262225"
+  },
+  {
+   "id": "284160220329709569-3",
+   "paging_token": "284160220329709569-3",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0262225"
+  },
+  {
+   "id": "284160220329709569-2",
+   "paging_token": "284160220329709569-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "2.8500000"
+  },
+  {
+   "id": "284160220329709569-1",
+   "paging_token": "284160220329709569-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-12-24T07:30:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.8500000"
+  },
+  {
+   "id": "284160168789827585-1",
+   "paging_token": "284160168789827585-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-12-24T07:29:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.8500000"
+  },
+  {
+   "id": "283705954523533313-14",
+   "paging_token": "283705954523533313-14",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+   "amount": "0.0139132"
+  },
+  {
+   "id": "283705954523533313-13",
+   "paging_token": "283705954523533313-13",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0139132"
+  },
+  {
+   "id": "283705954523533313-12",
+   "paging_token": "283705954523533313-12",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0139132"
+  },
+  {
+   "id": "283705954523533313-11",
+   "paging_token": "283705954523533313-11",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0139132"
+  },
+  {
+   "id": "283705954523533313-10",
+   "paging_token": "283705954523533313-10",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAVYRDPTEBGOJWZZIMPDEKSBZMKV6MMP4SZYMDOAX6OU22ULQ522WEB2",
+   "amount": "2.7558877"
+  },
+  {
+   "id": "283705954523533313-9",
+   "paging_token": "283705954523533313-9",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+   "amount": "2.7558877"
+  },
+  {
+   "id": "283705954523533313-8",
+   "paging_token": "283705954523533313-8",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+   "amount": "2.7558877"
+  },
+  {
+   "id": "283705954523533313-7",
+   "paging_token": "283705954523533313-7",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "2.7558877"
+  },
+  {
+   "id": "283705954523533313-6",
+   "paging_token": "283705954523533313-6",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAKEY2HIE324O6EX6HFTZK2UFDEYINXDFDVKU3I55AK6SOCHLSGGDQA6",
+   "amount": "0.0501991"
+  },
+  {
+   "id": "283705954523533313-5",
+   "paging_token": "283705954523533313-5",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+   "amount": "0.0501991"
+  },
+  {
+   "id": "283705954523533313-4",
+   "paging_token": "283705954523533313-4",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+   "amount": "0.0501991"
+  },
+  {
+   "id": "283705954523533313-3",
+   "paging_token": "283705954523533313-3",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0501991"
+  },
+  {
+   "id": "283705954523533313-2",
+   "paging_token": "283705954523533313-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "2.8200000"
+  },
+  {
+   "id": "283705954523533313-1",
+   "paging_token": "283705954523533313-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-12-18T04:35:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.8200000"
+  },
+  {
+   "id": "283694916457242625-1",
+   "paging_token": "283694916457242625-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-12-18T01:01:32Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.8200000"
+  },
+  {
+   "id": "283694538502270977-16",
+   "paging_token": "283694538502270977-16",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CARROAQXQL4PSCBCIEPKM6JEQ67UNZO36CWXFOQPJ4TD4NDR2HVX3PKP",
+   "amount": "0.0586452"
+  },
+  {
+   "id": "283694538502270977-15",
+   "paging_token": "283694538502270977-15",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0586452"
+  },
+  {
+   "id": "283694538502270977-14",
+   "paging_token": "283694538502270977-14",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CBWEU6GLXBPFULQZNWQZXQ24ZIKTFA7KJAKSXCBP7JUVTFIQB4ELOBUN",
+   "amount": "0.0586452"
+  },
+  {
+   "id": "283694538502270977-13",
+   "paging_token": "283694538502270977-13",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.0586452"
+  },
+  {
+   "id": "283694538502270977-12",
+   "paging_token": "283694538502270977-12",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAVYRDPTEBGOJWZZIMPDEKSBZMKV6MMP4SZYMDOAX6OU22ULQ522WEB2",
+   "amount": "11.6163590"
+  },
+  {
+   "id": "283694538502270977-11",
+   "paging_token": "283694538502270977-11",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+   "amount": "11.6163590"
+  },
+  {
+   "id": "283694538502270977-10",
+   "paging_token": "283694538502270977-10",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CC4W2NNP2XD32XOCZEPY6ITVUHUOTXH5Z7FSXA3ZCOKVUNS4KHSOMNUO",
+   "amount": "11.6163590"
+  },
+  {
+   "id": "283694538502270977-9",
+   "paging_token": "283694538502270977-9",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "11.6163590"
+  },
+  {
+   "id": "283694538502270977-8",
+   "paging_token": "283694538502270977-8",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CAKEY2HIE324O6EX6HFTZK2UFDEYINXDFDVKU3I55AK6SOCHLSGGDQA6",
+   "amount": "0.2115948"
+  },
+  {
+   "id": "283694538502270977-7",
+   "paging_token": "283694538502270977-7",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+   "amount": "0.2115948"
+  },
+  {
+   "id": "283694538502270977-6",
+   "paging_token": "283694538502270977-6",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCTU4DMVVX3PYLTO3L45VGR3RMWZBIUGA2QIBKUHJV7FAJWXTGQNT437",
+   "amount": "0.2115948"
+  },
+  {
+   "id": "283694538502270977-5",
+   "paging_token": "283694538502270977-5",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "0.2115948"
+  },
+  {
+   "id": "283694538502270977-4",
+   "paging_token": "283694538502270977-4",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDBOMWCEEJANNHOLU7HLHXPBLDO7AOTUISHTSWE7X5HJ3TPTA4WDT23E",
+   "amount": "11.8865990"
+  },
+  {
+   "id": "283694538502270977-3",
+   "paging_token": "283694538502270977-3",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "11.8865990"
+  },
+  {
+   "id": "283694538502270977-2",
+   "paging_token": "283694538502270977-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "11.8865990"
+  },
+  {
+   "id": "283694538502270977-1",
+   "paging_token": "283694538502270977-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-12-18T00:54:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CDQRIJZPY5WSBY2NPPH2WDVUPO7VAASYP3OPAO5QS3ATLEFMUCXUEMAQ",
+   "amount": "11.8865990"
+  },
+  {
+   "id": "283251229156048897-2",
+   "paging_token": "283251229156048897-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-12-12T01:31:47Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "3.6800000"
+  },
+  {
+   "id": "283251229156048897-1",
+   "paging_token": "283251229156048897-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-12-12T01:31:47Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.6800000"
+  },
+  {
+   "id": "283251181910994945-1",
+   "paging_token": "283251181910994945-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-12-12T01:30:52Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.6800000"
+  },
+  {
+   "id": "282135946408239105-2",
+   "paging_token": "282135946408239105-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-11-26T23:25:39Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "8.1900000"
+  },
+  {
+   "id": "282135946408239105-1",
+   "paging_token": "282135946408239105-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-11-26T23:25:39Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "8.1900000"
+  },
+  {
+   "id": "282135864803508225-1",
+   "paging_token": "282135864803508225-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-11-26T23:24:04Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "8.1900000"
+  },
+  {
+   "id": "280942486665555969-2",
+   "paging_token": "280942486665555969-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-11-10T21:29:02Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "21.3900000"
+  },
+  {
+   "id": "280942396471771137-2",
+   "paging_token": "280942396471771137-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-11-10T21:27:17Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "21.3900002"
+  },
+  {
+   "id": "280942396471771137-1",
+   "paging_token": "280942396471771137-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-11-10T21:27:17Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "21.3900002"
+  },
+  {
+   "id": "280826131706744833-2",
+   "paging_token": "280826131706744833-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-11-09T07:51:27Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "2.1800000"
+  },
+  {
+   "id": "280826131706744833-1",
+   "paging_token": "280826131706744833-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-11-09T07:51:27Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.1800000"
+  },
+  {
+   "id": "280637659951816705-1",
+   "paging_token": "280637659951816705-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-11-06T18:54:37Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.8800000"
+  },
+  {
+   "id": "280625015568588801-2",
+   "paging_token": "280625015568588801-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-11-06T14:49:17Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "8.5500000"
+  },
+  {
+   "id": "280625015568588801-1",
+   "paging_token": "280625015568588801-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-11-06T14:49:17Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "8.5500000"
+  },
+  {
+   "id": "280584754544640001-1",
+   "paging_token": "280584754544640001-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-11-06T01:48:06Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "7.3300000"
+  },
+  {
+   "id": "280561548836388865-1",
+   "paging_token": "280561548836388865-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-11-05T18:17:51Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5200000"
+  },
+  {
+   "id": "280254050653483009-2",
+   "paging_token": "280254050653483009-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-11-01T14:47:19Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "9.3900000"
+  },
+  {
+   "id": "280254050653483009-1",
+   "paging_token": "280254050653483009-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-11-01T14:47:19Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "9.3900000"
+  },
+  {
+   "id": "280247225949650945-1",
+   "paging_token": "280247225949650945-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-11-01T12:34:54Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "9.3900000"
+  },
+  {
+   "id": "280140474538151937-2",
+   "paging_token": "280140474538151937-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-31T02:03:39Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "1.2500000"
+  },
+  {
+   "id": "280140474538151937-1",
+   "paging_token": "280140474538151937-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-31T02:03:39Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.2500000"
+  },
+  {
+   "id": "280139989206286337-1",
+   "paging_token": "280139989206286337-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-31T01:54:14Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.2500000"
+  },
+  {
+   "id": "279984781973176321-2",
+   "paging_token": "279984781973176321-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-28T23:42:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "22.8700000"
+  },
+  {
+   "id": "279984507095425025-2",
+   "paging_token": "279984507095425025-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-28T23:37:28Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "22.8700007"
+  },
+  {
+   "id": "279984507095425025-1",
+   "paging_token": "279984507095425025-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-10-28T23:37:28Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "22.8700007"
+  },
+  {
+   "id": "279829574740926465-2",
+   "paging_token": "279829574740926465-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-26T21:31:23Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "1.5600000"
+  },
+  {
+   "id": "279829574740926465-1",
+   "paging_token": "279829574740926465-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-26T21:31:23Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5600000"
+  },
+  {
+   "id": "279829540380065793-1",
+   "paging_token": "279829540380065793-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-26T21:30:43Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5600000"
+  },
+  {
+   "id": "279829067936083969-2",
+   "paging_token": "279829067936083969-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-26T21:21:33Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "1.4100000"
+  },
+  {
+   "id": "279829067936083969-1",
+   "paging_token": "279829067936083969-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-26T21:21:33Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.4100000"
+  },
+  {
+   "id": "279828724336467969-1",
+   "paging_token": "279828724336467969-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-26T21:14:53Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.4100000"
+  },
+  {
+   "id": "279607623715508225-2",
+   "paging_token": "279607623715508225-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-23T21:44:58Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "1.6100000"
+  },
+  {
+   "id": "279607623715508225-1",
+   "paging_token": "279607623715508225-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-23T21:44:58Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.6100000"
+  },
+  {
+   "id": "279607537815822337-1",
+   "paging_token": "279607537815822337-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-23T21:43:18Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.0600000"
+  },
+  {
+   "id": "279607400376844289-1",
+   "paging_token": "279607400376844289-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-23T21:40:38Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5500000"
+  },
+  {
+   "id": "279530971435819009-2",
+   "paging_token": "279530971435819009-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-22T20:57:43Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "3.6000000"
+  },
+  {
+   "id": "279530971435819009-1",
+   "paging_token": "279530971435819009-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-22T20:57:43Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.6000000"
+  },
+  {
+   "id": "279526285625176065-1",
+   "paging_token": "279526285625176065-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-22T19:26:48Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.7100000"
+  },
+  {
+   "id": "279459610551787521-1",
+   "paging_token": "279459610551787521-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-21T21:53:08Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.4800000"
+  },
+  {
+   "id": "279326024184025089-1",
+   "paging_token": "279326024184025089-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-20T02:41:13Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.4100000"
+  },
+  {
+   "id": "279230250709426177-2",
+   "paging_token": "279230250709426177-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-18T19:42:58Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "2.3000000"
+  },
+  {
+   "id": "279230250709426177-1",
+   "paging_token": "279230250709426177-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-18T19:42:58Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.3000000"
+  },
+  {
+   "id": "279144192448917505-2",
+   "paging_token": "279144192448917505-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-17T15:53:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.8000000"
+  },
+  {
+   "id": "279143956225384449-1",
+   "paging_token": "279143956225384449-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-17T15:48:37Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5500000"
+  },
+  {
+   "id": "279095697972711425-1",
+   "paging_token": "279095697972711425-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-17T00:12:17Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5500000"
+  },
+  {
+   "id": "278955265428074497-2",
+   "paging_token": "278955265428074497-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-15T02:47:32Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "2.1700000"
+  },
+  {
+   "id": "278955265428074497-1",
+   "paging_token": "278955265428074497-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-15T02:47:32Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.1700000"
+  },
+  {
+   "id": "278856111811989505-1",
+   "paging_token": "278856111811989505-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-13T18:43:42Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.1700000"
+  },
+  {
+   "id": "278613128332435457-2",
+   "paging_token": "278613128332435457-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-10T12:09:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.7800000"
+  },
+  {
+   "id": "278572755639619585-1",
+   "paging_token": "278572755639619585-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-09T23:05:52Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.6400000"
+  },
+  {
+   "id": "278482488311988225-1",
+   "paging_token": "278482488311988225-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-08T17:54:27Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.1400000"
+  },
+  {
+   "id": "278410599150387201-2",
+   "paging_token": "278410599150387201-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-07T18:39:37Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "0.6800000"
+  },
+  {
+   "id": "278410599150387201-1",
+   "paging_token": "278410599150387201-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-07T18:39:37Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.6800000"
+  },
+  {
+   "id": "278402412942249985-2",
+   "paging_token": "278402412942249985-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-07T16:00:47Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.8000000"
+  },
+  {
+   "id": "278402266913423361-2",
+   "paging_token": "278402266913423361-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-07T15:57:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.8000000"
+  },
+  {
+   "id": "278402228258672641-1",
+   "paging_token": "278402228258672641-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-07T15:57:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.2800000"
+  },
+  {
+   "id": "278349211182211073-2",
+   "paging_token": "278349211182211073-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-06T22:48:32Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.7400000"
+  },
+  {
+   "id": "278348760210280449-1",
+   "paging_token": "278348760210280449-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-06T22:39:47Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.2200000"
+  },
+  {
+   "id": "278348609886711809-1",
+   "paging_token": "278348609886711809-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-06T22:36:52Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.5200000"
+  },
+  {
+   "id": "278297933567873025-2",
+   "paging_token": "278297933567873025-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-06T06:13:37Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "1.6900000"
+  },
+  {
+   "id": "278297933567873025-1",
+   "paging_token": "278297933567873025-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-06T06:13:37Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.6900000"
+  },
+  {
+   "id": "278297791833399297-1",
+   "paging_token": "278297791833399297-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-06T06:10:52Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.6900000"
+  },
+  {
+   "id": "278228969277931521-2",
+   "paging_token": "278228969277931521-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-05T07:55:32Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "0.9700000"
+  },
+  {
+   "id": "278228969277931521-1",
+   "paging_token": "278228969277931521-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-05T07:55:32Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.9700000"
+  },
+  {
+   "id": "278228754529566721-1",
+   "paging_token": "278228754529566721-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-05T07:51:22Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.9700000"
+  },
+  {
+   "id": "278156526064541697-2",
+   "paging_token": "278156526064541697-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-04T08:29:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "3.0500000"
+  },
+  {
+   "id": "278156526064541697-1",
+   "paging_token": "278156526064541697-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-04T08:29:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.0500000"
+  },
+  {
+   "id": "278155001350914049-1",
+   "paging_token": "278155001350914049-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-10-04T08:00:22Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "3.0500000"
+  },
+  {
+   "id": "277910128086069249-2",
+   "paging_token": "277910128086069249-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-10-01T00:49:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "0.5000000"
+  },
+  {
+   "id": "277910128086069249-1",
+   "paging_token": "277910128086069249-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-10-01T00:49:12Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.5000000"
+  },
+  {
+   "id": "277889447818391553-2",
+   "paging_token": "277889447818391553-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-09-30T18:07:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.5000001"
+  },
+  {
+   "id": "277889447818391553-1",
+   "paging_token": "277889447818391553-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_debited",
+   "type_i": 97,
+   "created_at": "2026-09-30T18:07:57Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "0.5000001"
+  },
+  {
+   "id": "277605460285849605-2",
+   "paging_token": "277605460285849605-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_created",
+   "type_i": 72,
+   "created_at": "2026-09-26T22:17:51Z",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277605460285849605-1",
+   "paging_token": "277605460285849605-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_created",
+   "type_i": 10,
+   "created_at": "2026-09-26T22:17:51Z",
+   "weight": 10
+  },
+  {
+   "id": "277605460285849604-2",
+   "paging_token": "277605460285849604-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_created",
+   "type_i": 72,
+   "created_at": "2026-09-26T22:17:51Z",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277605460285849604-1",
+   "paging_token": "277605460285849604-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_created",
+   "type_i": 10,
+   "created_at": "2026-09-26T22:17:51Z",
+   "weight": 10
+  },
+  {
+   "id": "277605460285849603-2",
+   "paging_token": "277605460285849603-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_removed",
+   "type_i": 74,
+   "created_at": "2026-09-26T22:17:51Z",
+   "former_sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277605460285849603-1",
+   "paging_token": "277605460285849603-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_removed",
+   "type_i": 11,
+   "created_at": "2026-09-26T22:17:51Z",
+   "weight": 0
+  },
+  {
+   "id": "277605460285849602-2",
+   "paging_token": "277605460285849602-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_removed",
+   "type_i": 74,
+   "created_at": "2026-09-26T22:17:51Z",
+   "former_sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277605460285849602-1",
+   "paging_token": "277605460285849602-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_removed",
+   "type_i": 11,
+   "created_at": "2026-09-26T22:17:51Z",
+   "weight": 0
+  },
+  {
+   "id": "277454702639300609-2",
+   "paging_token": "277454702639300609-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-09-24T21:32:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "1.1800000"
+  },
+  {
+   "id": "277454702639300609-1",
+   "paging_token": "277454702639300609-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-09-24T21:32:44Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.1800000"
+  },
+  {
+   "id": "277454487890038785-1",
+   "paging_token": "277454487890038785-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-09-24T21:28:34Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.1800000"
+  },
+  {
+   "id": "277170435933392897-2",
+   "paging_token": "277170435933392897-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-09-21T01:37:13Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "0.6000000"
+  },
+  {
+   "id": "277170435933392897-1",
+   "paging_token": "277170435933392897-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-09-21T01:37:13Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.6000000"
+  },
+  {
+   "id": "277160501674020865-2",
+   "paging_token": "277160501674020865-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "contract_credited",
+   "type_i": 96,
+   "created_at": "2026-09-20T22:24:28Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "contract": "CCL6TGU633AYATTQ35EXXS36X7UEJGFAW2JOJCQ2WRKIIXSJQTFLX53M",
+   "amount": "2.0000000"
+  },
+  {
+   "id": "277160501674020865-1",
+   "paging_token": "277160501674020865-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-09-20T22:24:28Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "2.0000000"
+  },
+  {
+   "id": "277159213183229953-1",
+   "paging_token": "277159213183229953-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-09-20T21:59:28Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "0.6200000"
+  },
+  {
+   "id": "277157997707800577-1",
+   "paging_token": "277157997707800577-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-09-20T21:35:53Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "amount": "1.9800000"
+  },
+  {
+   "id": "277157984822394888-2",
+   "paging_token": "277157984822394888-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "trustline_sponsorship_created",
+   "type_i": 63,
+   "created_at": "2026-09-20T21:35:38Z",
+   "asset_type": "credit_alphanum12",
+   "asset": "USDT0:GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277157984822394888-1",
+   "paging_token": "277157984822394888-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "trustline_created",
+   "type_i": 20,
+   "created_at": "2026-09-20T21:35:38Z",
+   "asset_type": "credit_alphanum12",
+   "asset_code": "USDT0",
+   "asset_issuer": "GATISXX6BZ6NC7IKQBY37CJD4SOZL3CYZJWXEDG6JVIY4WBS6KXJHN6Q",
+   "limit": "922337203685.4775807"
+  },
+  {
+   "id": "277157984822394887-2",
+   "paging_token": "277157984822394887-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "trustline_sponsorship_created",
+   "type_i": 63,
+   "created_at": "2026-09-20T21:35:38Z",
+   "asset_type": "credit_alphanum4",
+   "asset": "USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277157984822394887-1",
+   "paging_token": "277157984822394887-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "trustline_created",
+   "type_i": 20,
+   "created_at": "2026-09-20T21:35:38Z",
+   "asset_type": "credit_alphanum4",
+   "asset_code": "USDC",
+   "asset_issuer": "GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "limit": "922337203685.4775807"
+  },
+  {
+   "id": "277157984822394886-2",
+   "paging_token": "277157984822394886-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_created",
+   "type_i": 72,
+   "created_at": "2026-09-20T21:35:38Z",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277157984822394886-1",
+   "paging_token": "277157984822394886-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_created",
+   "type_i": 10,
+   "created_at": "2026-09-20T21:35:38Z",
+   "weight": 20
+  },
+  {
+   "id": "277157984822394885-2",
+   "paging_token": "277157984822394885-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_removed",
+   "type_i": 11,
+   "created_at": "2026-09-20T21:35:38Z",
+   "weight": 0
+  },
+  {
+   "id": "277157984822394885-1",
+   "paging_token": "277157984822394885-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_thresholds_updated",
+   "type_i": 4,
+   "created_at": "2026-09-20T21:35:38Z",
+   "low_threshold": 20,
+   "med_threshold": 20,
+   "high_threshold": 20
+  },
+  {
+   "id": "277157984822394884-2",
+   "paging_token": "277157984822394884-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_created",
+   "type_i": 72,
+   "created_at": "2026-09-20T21:35:38Z",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277157984822394884-1",
+   "paging_token": "277157984822394884-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_created",
+   "type_i": 10,
+   "created_at": "2026-09-20T21:35:38Z",
+   "weight": 10
+  },
+  {
+   "id": "277157984822394883-2",
+   "paging_token": "277157984822394883-2",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_sponsorship_created",
+   "type_i": 72,
+   "created_at": "2026-09-20T21:35:38Z",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277157984822394883-1",
+   "paging_token": "277157984822394883-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_created",
+   "type_i": 10,
+   "created_at": "2026-09-20T21:35:38Z",
+   "weight": 10
+  },
+  {
+   "id": "277157984822394882-4",
+   "paging_token": "277157984822394882-4",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_sponsorship_created",
+   "type_i": 60,
+   "created_at": "2026-09-20T21:35:38Z",
+   "sponsor": "GDKAASL4YNMSQWOGTIXPFZ3LQTFYOSITK5J5MGOBV5IQCPNIYFOUSPE2"
+  },
+  {
+   "id": "277157984822394882-3",
+   "paging_token": "277157984822394882-3",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "signer_created",
+   "type_i": 10,
+   "created_at": "2026-09-20T21:35:38Z",
+   "weight": 1
+  },
+  {
+   "id": "277157984822394882-1",
+   "paging_token": "277157984822394882-1",
+   "account": "GB2CB7CZRO5ZIT7B257U6XRX3BLNYOPUM4PIV6FCLU5L34JNYFDY4TK4",
+   "type": "account_created",
+   "type_i": 0,
+   "created_at": "2026-09-20T21:35:38Z",
+   "starting_balance": "0.0000000"
+  }
+ ]
+}
