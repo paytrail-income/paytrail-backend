@@ -4,7 +4,7 @@
 
 | Service | Address | What it is |
 |---|---|---|
-| `paytrail-income-app` | https://paytrail-income-app.onrender.com | The web app, built from `tap-frontend` |
+| `paytrail-income-app` | https://paytrail-income-app.onrender.com | The web app, built from `paytrail-app` |
 | `paytrail-income-api` | https://paytrail-income-api.onrender.com | This API |
 
 Nothing here needs a paid plan.
@@ -17,7 +17,7 @@ Nothing here needs a paid plan.
    can see both repositories.
 3. Open the Blueprint:
 
-   [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/tapped-twice/tap-backend)
+   [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/paytrail-income/paytrail-backend)
 
 4. When asked for `COINGECKO_API_KEY`, paste the key. Then apply the Blueprint.
 5. Open the app, paste a public address and make a statement.
@@ -42,7 +42,3 @@ The API allows 10 statements a minute for each visitor. It tells visitors apart 
 `cf-connecting-ip` header, which has not been checked on a live deploy. Make more than 10
 requests in a minute from one connection: the extra ones should get "Too many requests",
 while a second connection (a phone on mobile data) still works.
-
-## After renaming the repositories
-
-Update `repo:` in `render.yaml` and the button link above.

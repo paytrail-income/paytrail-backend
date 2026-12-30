@@ -8,8 +8,8 @@ and returns every payment in and out, labelled, with its value on the day.
 
 A statement is a record of payments. **It is not tax advice.**
 
-The other parts: the [web app](https://github.com/tapped-twice/tap-frontend) and the
-[receipts contract](https://github.com/tapped-twice/tap-engine).
+The other parts: the [web app](https://github.com/paytrail-income/paytrail-app) and the
+[receipts contract](https://github.com/paytrail-income/paytrail-contracts).
 
 ## Run it
 

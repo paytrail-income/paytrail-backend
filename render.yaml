@@ -1,4 +1,4 @@
-# The free demo on Render: the API from this repository and the web app from tap-frontend.
+# The free demo on Render: the API from this repository and the web app from paytrail-app.
 # Steps and limits are in DEPLOY.md.
 services:
   - type: web
@@ -25,7 +25,7 @@ services:
   - type: web
     name: paytrail-income-app
     runtime: static
-    repo: https://github.com/tapped-twice/tap-frontend
+    repo: https://github.com/paytrail-income/paytrail-app
     buildCommand: npm ci && npm run build
     staticPublishPath: ./dist
     autoDeployTrigger: checksPass
