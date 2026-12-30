@@ -79,3 +79,36 @@ describe('API', () => {
     expect((await post({ address: ME })).status).toBe(429);
   });
 });
+
+describe('rate limit behind a host', () => {
+  const app = createApp({
+    now: () => now,
+    requestsPerMinute: 1,
+    clientIpHeader: 'CF-Connecting-IP',
+    history: { fetchHistory: async () => ({ operations: [], effects: [], truncated: false }) },
+    prices: { dailyPrices: async () => new Map() },
+  });
+  let url = '';
+
+  beforeAll(async () => {
+    await new Promise<void>((resolve) => app.listen(0, resolve));
+    url = `http://127.0.0.1:${(app.address() as AddressInfo).port}`;
+  });
+  afterAll(() => void app.close());
+
+  // Every visitor arrives through the same last proxy.
+  const statusFor = async (visitor: string) =>
+    (
+      await fetch(`${url}/statement`, {
+        method: 'POST',
+        headers: { 'cf-connecting-ip': visitor, 'x-forwarded-for': `${visitor}, 10.0.0.1` },
+        body: JSON.stringify({ address: ME }),
+      })
+    ).status;
+
+  it('counts each visitor on their own', async () => {
+    expect(await statusFor('203.0.113.1')).toBe(200);
+    expect(await statusFor('203.0.113.2')).toBe(200);
+    expect(await statusFor('203.0.113.1')).toBe(429);
+  });
+});

@@ -10,4 +10,5 @@ createApp({
   prices: coinGeckoSource({ apiKey: env.COINGECKO_API_KEY || undefined }),
   receiptsContractId: env.RECEIPTS_CONTRACT_ID || undefined,
   allowedOrigin: env.ALLOWED_ORIGIN || undefined,
+  clientIpHeader: env.CLIENT_IP_HEADER || undefined,
 }).listen(port, () => console.log(`Paytrail API listening on port ${port}`));

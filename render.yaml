@@ -1,0 +1,36 @@
+# The free demo on Render: the API from this repository and the web app from tap-frontend.
+# Steps and limits are in DEPLOY.md.
+services:
+  - type: web
+    name: paytrail-income-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NODE_VERSION
+        value: '22'
+      - key: ALLOWED_ORIGIN
+        value: https://paytrail-income-app.onrender.com
+      # Render sits behind Cloudflare, which puts the visitor's address here.
+      - key: CLIENT_IP_HEADER
+        value: cf-connecting-ip
+      # Asked for when the Blueprint is first created. Never commit the key.
+      - key: COINGECKO_API_KEY
+        sync: false
+
+  - type: web
+    name: paytrail-income-app
+    runtime: static
+    repo: https://github.com/tapped-twice/tap-frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: ./dist
+    autoDeployTrigger: checksPass
+    envVars:
+      - key: NODE_VERSION
+        value: '22'
+      - key: VITE_API_URL
+        value: https://paytrail-income-api.onrender.com

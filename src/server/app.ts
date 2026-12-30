@@ -89,11 +89,14 @@ async function readJson(request: IncomingMessage): Promise<unknown> {
 export interface AppOptions extends StatementDeps {
   allowedOrigin?: string;
   requestsPerMinute?: number;
+  /** Header in which the host puts the visitor's address, such as `cf-connecting-ip`. */
+  clientIpHeader?: string;
 }
 
 export function createApp(options: AppOptions) {
   const limit = options.requestsPerMinute ?? 10;
   const origin = options.allowedOrigin ?? '*';
+  const ipHeader = options.clientIpHeader?.toLowerCase();
   const now = options.now ?? (() => new Date());
   let window = 0;
   let counts = new Map<string, number>();
@@ -120,6 +123,14 @@ export function createApp(options: AppOptions) {
     response.end(body === undefined ? '' : JSON.stringify(body));
   }
 
+  /** Who the rate limit counts against. */
+  function clientOf(request: IncomingMessage): string {
+    const named = ipHeader ? request.headers[ipHeader]?.toString() : undefined;
+    // Behind a single proxy the client is the last address it appended.
+    const forwarded = request.headers['x-forwarded-for']?.toString().split(',').at(-1)?.trim();
+    return named || forwarded || request.socket.remoteAddress || '';
+  }
+
   // Nothing about a request is logged or stored: an address plus income is sensitive.
   return createServer(async (request, response) => {
     try {
@@ -128,9 +139,7 @@ export function createApp(options: AppOptions) {
         return send(response, 200, { ok: true });
       }
       if (request.method === 'POST' && request.url === '/statement') {
-        // Behind a host's proxy the client is the last address it appended.
-        const forwarded = request.headers['x-forwarded-for']?.toString().split(',').at(-1)?.trim();
-        if (overLimit(forwarded ?? request.socket.remoteAddress ?? '')) {
+        if (overLimit(clientOf(request))) {
           return send(response, 429, { error: 'Too many requests. Wait a minute.' });
         }
         const parsed = parseRequest(await readJson(request), now());

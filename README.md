@@ -24,7 +24,8 @@ npm run dev
 curl -X POST http://localhost:8787/statement -d '{"address":"G..."}'
 ```
 
-Settings are listed in [.env.example](.env.example).
+Settings are listed in [.env.example](.env.example). To put it online for free, see
+[DEPLOY.md](DEPLOY.md).
 
 ## API
 
