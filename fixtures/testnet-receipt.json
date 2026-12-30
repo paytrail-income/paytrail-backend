@@ -1,0 +1,78 @@
+{
+ "network": "testnet",
+ "contractId": "CCIIFC3EKYIBYA77XNPYP7JYRV23GQ5BLE2JXUBVM66RTX7W234L3N27",
+ "operation": {
+  "id": "27996022764568577",
+  "type": "invoke_host_function",
+  "source_account": "GC2TTKYXU3ZNV2XOZP3E7BS7DOR7KCWAUDOMQQFYLGHTCW22ZLXWXAZS",
+  "transaction_hash": "43508df97c832d8558e8f76f13c45f0aca463fbaef2741b4a347f24e04327844",
+  "transaction_successful": true,
+  "created_at": "2026-12-30T07:22:02Z",
+  "transaction": {
+   "fee_account": "GC2TTKYXU3ZNV2XOZP3E7BS7DOR7KCWAUDOMQQFYLGHTCW22ZLXWXAZS",
+   "fee_charged": "8666"
+  },
+  "function": "HostFunctionTypeHostFunctionTypeInvokeContract",
+  "parameters": [
+   {
+    "value": "AAAAEgAAAAGQgotkVhAcA/+7X4f9OI11s0OhWTSb0DVnvRnf9tb4vQ==",
+    "type": "Address"
+   },
+   {
+    "value": "AAAADwAAAANwYXkA",
+    "type": "Sym"
+   },
+   {
+    "value": "AAAAEgAAAAAAAAAAtTmrF6by2uruy/ZPhl8bo/UKwKDcyEC4WY8xW1rK72s=",
+    "type": "Address"
+   },
+   {
+    "value": "AAAAEgAAAAAAAAAAZk+FlEIgv16c1RX8quTbQkJHlh+07caT67vZ3pKOIiE=",
+    "type": "Address"
+   },
+   {
+    "value": "AAAAEgAAAAHXkotywnA8z+r365/0701QSlWouXn8m0UOoshCtNHOYQ==",
+    "type": "Address"
+   },
+   {
+    "value": "AAAACgAAAAAAAAAAAAAAAA7msoA=",
+    "type": "I128"
+   },
+   {
+    "value": "AAAADgAAACBUZXN0bmV0IGludm9pY2UgMDAxOiBsb2dvIGRlc2lnbg==",
+    "type": "Str"
+   }
+  ],
+  "asset_balance_changes": [
+   {
+    "asset_type": "native",
+    "type": "transfer",
+    "from": "GC2TTKYXU3ZNV2XOZP3E7BS7DOR7KCWAUDOMQQFYLGHTCW22ZLXWXAZS",
+    "to": "GBTE7BMUIIQL6XU42UK7ZKXE3NBEER4WD62O3RUT5O55TXUSRYRCDIYN",
+    "amount": "25.0000000"
+   }
+  ]
+ },
+ "effects": [
+  {
+   "id": "0027996022764568577-0000000001",
+   "paging_token": "27996022764568577-1",
+   "account": "GC2TTKYXU3ZNV2XOZP3E7BS7DOR7KCWAUDOMQQFYLGHTCW22ZLXWXAZS",
+   "type": "account_debited",
+   "type_i": 3,
+   "created_at": "2026-12-30T07:22:02Z",
+   "asset_type": "native",
+   "amount": "25.0000000"
+  },
+  {
+   "id": "0027996022764568577-0000000002",
+   "paging_token": "27996022764568577-2",
+   "account": "GBTE7BMUIIQL6XU42UK7ZKXE3NBEER4WD62O3RUT5O55TXUSRYRCDIYN",
+   "type": "account_credited",
+   "type_i": 2,
+   "created_at": "2026-12-30T07:22:02Z",
+   "asset_type": "native",
+   "amount": "25.0000000"
+  }
+ ]
+}
