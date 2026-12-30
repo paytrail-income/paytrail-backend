@@ -36,9 +36,9 @@ on the app and `ALLOWED_ORIGIN` on the API to the real addresses, and redeploy b
 - A workspace gets 750 free hours a month and a limited amount of traffic. See Render's
   [free plan page](https://render.com/docs/free).
 
-## Check after the first deploy
+## The request limit
 
-The API allows 10 statements a minute for each visitor. It tells visitors apart by the
-`cf-connecting-ip` header, which has not been checked on a live deploy. Make more than 10
-requests in a minute from one connection: the extra ones should get "Too many requests",
-while a second connection (a phone on mobile data) still works.
+The API allows 10 statements a minute for each visitor, told apart by the
+`cf-connecting-ip` header. Checked on the live demo on 30 December 2026: from one
+connection the 11th request is refused, and faked address headers do not get around it.
+It has not been checked from two connections at once.

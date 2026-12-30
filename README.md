@@ -8,6 +8,9 @@ and returns every payment in and out, labelled, with its value on the day.
 
 A statement is a record of payments. **It is not tax advice.**
 
+**Live demo:** https://paytrail-income-app.onrender.com. It runs on a free plan, so the first
+statement after a quiet spell can take about a minute.
+
 The other parts: the [web app](https://github.com/paytrail-income/paytrail-app) and the
 [receipts contract](https://github.com/paytrail-income/paytrail-contracts).
 
@@ -84,7 +87,6 @@ that the rows add up to today's balance of every asset.
   those two need an exchange rate source.
 - Better labels for claimable balances, liquidity pools and account merges.
 - Custom contract tokens, full history, accounts and QuickBooks export.
-- No public deployment yet.
 
 ## Data and credits
 
